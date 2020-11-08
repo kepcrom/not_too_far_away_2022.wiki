@@ -5,4 +5,4 @@ Last Updated: 2020-11-08
 
 Developer Links
 -----
-[Page Design Rules](Page Design Rules)
+[Page Design Rules](Page-Design-Rules)
